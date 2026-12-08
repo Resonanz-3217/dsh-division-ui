@@ -1,43 +1,52 @@
 {
-  "name": "dsh-division-ui",
-  "version": "1.0.1",
-  "type": "module",
-  "description": "The Division (全境封锁) interface skin for DeepSeek Harness: SHD instrumentation over the session view, a Manhattan street chart behind the transcript, and a boot sequence on startup.",
-  "exports": {
-    ".": "./index.js",
-    "./client": "./client.js",
-    "./icon": "./icon.svg"
-  },
-  "files": [
-    "index.js",
-    "client.js",
-    "cordis.patch.yml",
-    "docs",
-    "screenshots",
-    "icon.svg",
-    "README.md",
-    "LICENSE"
-  ],
-  "dsh": {
-    "bundle": {
-      "patch": "./cordis.patch.yml"
-    },
-    "client": {
-      "platform": "web",
-      "immediately": true,
-      "inject": [
-        "@deepseek-ai/dsh-client-ui-theme",
-        "@deepseek-ai/dsh-client-ui-conversation",
-        "@deepseek-ai/dsh-client-ui-sidebar"
-      ]
-    }
-  },
-  "keywords": [
-    "dsh",
-    "dsh-plugin",
-    "theme",
-    "skin",
-    "division"
-  ],
-  "license": "MIT"
+    "name":  "dsh-division-ui",
+    "version":  "1.1.8",
+    "type":  "module",
+    "description":  "The Division (全境封锁) interface skin for DeepSeek Harness: SHD instrumentation over the session view, a Manhattan street chart behind the transcript, and a boot sequence on startup.",
+    "exports":  {
+                    ".":  "./index.js",
+                    "./client":  "./client.js",
+                    "./icon":  "./icon.svg"
+                },
+    "files":  [
+                  "index.js",
+                  "client.js",
+                  "cordis.patch.yml",
+                  "docs",
+                  "screenshots",
+                  "icon.svg",
+                  "README.md",
+                  "LICENSE"
+              ],
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "./cordis.patch.yml"
+                           },
+                "client":  {
+                               "platform":  "web",
+                               "immediately":  true,
+                               "inject":  [
+                                              "@deepseek-ai/dsh-client-ui-theme",
+                                              "@deepseek-ai/dsh-client-ui-conversation",
+                                              "@deepseek-ai/dsh-client-ui-sidebar"
+                                          ]
+                           }
+            },
+    "keywords":  [
+                     "dsh",
+                     "dsh-plugin",
+                     "theme",
+                     "skin",
+                     "division"
+                 ],
+    "license":  "MIT",
+    "author":  "Resonanz-3217",
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/Resonanz-3217/dsh-division-ui.git"
+                   },
+    "homepage":  "https://github.com/Resonanz-3217/dsh-division-ui#readme",
+    "bugs":  {
+                 "url":  "https://github.com/Resonanz-3217/dsh-division-ui/issues"
+             }
 }
