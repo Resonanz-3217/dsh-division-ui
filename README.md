@@ -82,9 +82,11 @@ index.js            host half: Config schema
 client.js           browser half: palette, artwork, layers, settings, startup sequence
 cordis.patch.yml    bundle row
 screenshots/        the four screenshots above, as captured
-docs/maps/          the 25 city charts, dark and light, as shipped sources
-docs/*.png          dial, ring, plate, skull and reticle art (embedded in client.js at build time)
+docs/preview.svg    the poster preview
 ```
+
+The city charts and dial art are embedded in `client.js` as data URIs, so the package
+needs no separate asset files at runtime.
 
 ## License
 
